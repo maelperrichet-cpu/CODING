@@ -1,0 +1,9 @@
+h1 {
+colour: rgb(255, 42, 0);
+font-familiy: Arial, sans-serif;
+text-align: center;
+background-color: rgb(33, 170, 188);
+border: 2px solid rgb(180, 25, 25);
+border-radius: 20px;
+padding: 20px;
+}
